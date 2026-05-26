@@ -6,10 +6,13 @@
 </template>
 
 <script setup lang="ts">
-import axios from 'axios'
+import axiosReq from '@/utils/axios-req'
 const listReq = () => {
-  axios.post('/mock/login').then(({ data }) => {
-    elMessage(data)
+  axiosReq({
+    url: '/mock/login',
+    method: 'post'
+  }).then((res) => {
+    elMessage(res)
   })
 }
 </script>
