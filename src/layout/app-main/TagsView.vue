@@ -40,7 +40,7 @@ import { getCurrentInstance, nextTick, onMounted, reactive, toRefs, watch } from
 import { Close } from '@element-plus/icons-vue'
 import { resolve } from 'path-browserify'
 import { useRoute, useRouter } from 'vue-router'
-import { storeToRefs } from 'pinia/dist/pinia'
+import { storeToRefs } from 'pinia'
 import type { RouterTypes } from '~/basic'
 import { useBasicStore } from '@/store/basic'
 import { useTagsViewStore } from '@/store/tags-view'

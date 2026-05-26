@@ -19,7 +19,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import { storeToRefs } from 'pinia/dist/pinia'
+import { storeToRefs } from 'pinia'
 import { useRoute } from 'vue-router'
 import Logo from './Logo.vue'
 import SidebarItem from './SidebarItem.vue'

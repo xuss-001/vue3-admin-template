@@ -18,7 +18,7 @@
 
 <script setup lang="ts">
 import { reactive, toRefs } from 'vue'
-import { storeToRefs } from 'pinia/dist/pinia'
+import { storeToRefs } from 'pinia'
 import SvgIcon from '@/icons/SvgIcon.vue'
 import { useConfigStore } from '@/store/config'
 const configStore = useConfigStore()

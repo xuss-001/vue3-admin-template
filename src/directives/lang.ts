@@ -1,5 +1,5 @@
 import { watch } from 'vue'
-import { storeToRefs } from 'pinia/dist/pinia'
+import { storeToRefs } from 'pinia'
 import { langTitle } from '@/hooks/use-common'
 import { useConfigStore } from '@/store/config'
 //element-plus

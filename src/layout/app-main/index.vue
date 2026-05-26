@@ -16,7 +16,7 @@
 </template>
 
 <script setup lang="ts">
-import { storeToRefs } from 'pinia/dist/pinia'
+import { storeToRefs } from 'pinia'
 import { useRoute } from 'vue-router'
 import type { rawConfig } from '~/basic'
 import { useBasicStore } from '@/store/basic'
