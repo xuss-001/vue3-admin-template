@@ -19,7 +19,7 @@ const state = reactive({
 const routes = computed(() => 'value')
 watch(
   () => props.name,
-  (oldValue, newValue) => {},
+  (newValue, oldValue) => {},
   { immediate: true }
 )
 
