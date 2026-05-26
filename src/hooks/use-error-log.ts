@@ -20,6 +20,8 @@ const errorLogReq = (errLog: string) => {
   }).then(() => {
     //通知错误列表页面更新数据
     bus.emit('reloadErrorPage', {})
+  }).catch(() => {
+    //错误日志上报失败，静默处理避免循环上报
   })
 }
 

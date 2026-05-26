@@ -55,7 +55,7 @@ service.interceptors.request.use(
   },
   (err) => {
     //发送请求失败
-    Promise.reject(err)
+    return Promise.reject(err)
   }
 )
 //请求后拦截

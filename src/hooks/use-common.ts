@@ -26,7 +26,12 @@ export function cloneDeep(value) {
 const { toClipboard } = useClipboard()
 export const copyValueToClipboard = (value: any) => {
   toClipboard(JSON.stringify(value))
-  ElMessage.success('复制成功')
+    .then(() => {
+      ElMessage.success('复制成功')
+    })
+    .catch(() => {
+      ElMessage.error('复制失败')
+    })
 }
 const { t, te } = i18n.global
 export const langTitle = (title) => {
