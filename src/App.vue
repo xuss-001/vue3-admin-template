@@ -30,10 +30,10 @@ onMounted(() => {
 })
 const route = useRoute()
 onMounted(() => {
-  const { setTheme, theme, setSize, size, setLanguage, language } = useConfigStore()
+  const { setTheme, theme, setSize, setLanguage } = useConfigStore()
   setTheme(theme)
-  setLanguage(language, route.meta?.title)
-  setSize(size)
+  setLanguage(language.value, route.meta?.title)
+  setSize(size.value)
   toggleHtmlClass(theme)
 })
 </script>

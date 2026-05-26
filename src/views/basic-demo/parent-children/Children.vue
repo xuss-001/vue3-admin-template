@@ -30,12 +30,12 @@
 import SubChildren from './SubChildren.vue'
 const props = defineProps({
   fatherName: {
-    require: true,
+    required: true,
     default: '',
     type: String
   },
   childrenTitle: {
-    require: true,
+    required: true,
     default: '',
     type: String
   }
