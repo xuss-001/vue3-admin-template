@@ -1,5 +1,5 @@
 //获取用户信息
-import axiosReq from 'axios'
+import axiosReq from '@/utils/axios-req'
 // export const userInfoReq = (): Promise<any> => {
 //   return new Promise((resolve) => {
 //     const reqConfig = {
