@@ -101,13 +101,13 @@ const basicStore = useBasicStore()
 
 const loginFunc = () => {
   loginReq(subForm)
-    .then(({ data }) => {
+    .then((res) => {
       elMessage('登录成功')
-      basicStore.setToken(data?.jwtToken)
+      basicStore.setToken(res?.data?.jwtToken)
       router.push('/')
     })
     .catch((err) => {
-      tipMessage.value = err?.msg
+      tipMessage.value = err
     })
     .finally(() => {
       subLoading.value = false
