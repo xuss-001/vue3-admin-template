@@ -1,27 +1,27 @@
 /*js 错误日志收集*/
 import { jsErrorCollection } from 'js-error-collection'
-import axiosReq from 'axios'
+import axiosReq from '@/utils/axios-req'
 import pack from '../../package.json'
 import settings from '@/settings.js'
 import bus from '@/utils/bus'
-//此处不要使用utils下的axios
 const reqUrl = '/integration-front/errorCollection/insert'
 let repeatErrorLogJudge = ''
 const errorLogReq = (errLog: string) => {
   axiosReq({
-    url: import.meta.env.VITE_APP_BASE_URL+reqUrl,
+    url: reqUrl,
     data: {
       pageUrl: window.location.href,
       errorLog: errLog,
       browserType: navigator.userAgent,
       version: pack.version
     },
-    method: 'post'
+    method: 'post',
+    isNotTipErrorMsg: true,
+    reqLoading: false
   }).then(() => {
-    //通知错误列表页面更新数据
     bus.emit('reloadErrorPage', {})
-  }).catch(() => {
-    //错误日志上报失败，静默处理避免循环上报
+  }).catch((err) => {
+    console.error('错误日志上报失败:', err)
   })
 }
 
